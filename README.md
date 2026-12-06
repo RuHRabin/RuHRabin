@@ -4,9 +4,9 @@
 
 # Hi, I'm Rakib Ul Hasan Rabin
 
-### Python & web developer, AI builder, from Bangladesh
+### Python & web developer, AI builder
 
-I build fast websites, fix sites that are slow on phones or missing from Google, write Python tools, and make interactive 3D for the web.
+I build fast websites, fix sites that are slow on phones or missing from Google, write Python tools and make interactive 3D for the web.
 
 [Website](https://ruhrbin.site) · [Work](https://ruhrbin.site/work) · [X](https://x.com/RuHRabin) · [Email](mailto:rabin@ruhrbin.site)
 
@@ -60,6 +60,7 @@ Free interactive 3D simulations for physics, chemistry and math, each with a sho
 - [Lantern Keeper](https://ruhrbin.site/Pixel-Perfect-Web/): a calm browser game (Canvas, Web Audio)
 - [Anime Assault: NYC](https://ruhrbin.site/Anime-Assault-Game/): a neon arena shooter in one HTML file
 - [WebVid](https://ruhrbin.site/WebVid/): films made entirely in code
+
 - [Sol-Mesh](https://github.com/RuHRabin/Sol-Mesh): serverless, encrypted P2P messaging for Android
 
 [All projects →](https://ruhrbin.site/work)
