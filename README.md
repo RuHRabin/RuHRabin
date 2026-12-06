@@ -8,7 +8,7 @@
 
 I build fast websites, fix sites that are slow on phones or missing from Google, write Python tools, and make interactive 3D for the web.
 
-[Website](https://ruhrbin.site) · [Work](https://ruhrbin.site/work) · [Services & prices](https://ruhrbin.site/#services) · [X](https://x.com/RuHRabin) · [Email](mailto:rabin@ruhrbin.site)
+[Website](https://ruhrbin.site) · [Work](https://ruhrbin.site/work) · [X](https://x.com/RuHRabin) · [Email](mailto:rabin@ruhrbin.site)
 
 </div>
 
@@ -61,24 +61,15 @@ Free interactive 3D simulations for physics, chemistry and math, each with a sho
 - [Anime Assault: NYC](https://ruhrbin.site/Anime-Assault-Game/): a neon arena shooter in one HTML file
 - [WebVid](https://ruhrbin.site/WebVid/): films made entirely in code
 - [Sol-Mesh](https://github.com/RuHRabin/Sol-Mesh): serverless, encrypted P2P messaging for Android
-- [Dokan Hisab](https://github.com/RuHRabin/Dokan-Hisab): offline shop accounting app in Bangla and English
 
 [All projects →](https://ruhrbin.site/work)
 </td>
 </tr>
 </table>
 
-## Work with me
+## Contact
 
-| Service | Price | Good when |
-|---|---|---|
-| Speed & mobile fix | $90, about 3 days | Your site is slow or broken on phones |
-| Google basics | $60, about 2 days | Google does not show your site, or shows it badly |
-| New fast website | from $250, about 7 days | You need a website that loads fast and brings in customers |
-| Python tools & automation | Quote | You have repetitive work, messy data or a model to try |
-| Interactive 3D & games | Quote | You want a product viewer, simulation or game in the browser |
-
-Not sure what your site needs? Run the free checkup at [check.ruhrbin.site](https://check.ruhrbin.site/), then email [rabin@ruhrbin.site](mailto:rabin@ruhrbin.site) or [contact@ruhrbin.site](mailto:contact@ruhrbin.site).
+For work or questions, see [ruhrbin.site](https://ruhrbin.site) or email [rabin@ruhrbin.site](mailto:rabin@ruhrbin.site) or [contact@ruhrbin.site](mailto:contact@ruhrbin.site).
 
 ## Tools
 
