@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.webp" width="100%" alt="RuHRabin">
-
 # Hi, I'm Rakib Ul Hasan Rabin
 
 ### Python & web developer, AI builder
