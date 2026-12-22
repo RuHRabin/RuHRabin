@@ -23,34 +23,18 @@ write Python tools and make interactive 3D for the web.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://check.ruhrbin.site/"><img src="assets/fixlist.webp" width="100%" alt="Fixlist: a website checkup form next to a sample report"></a>
-<h3><a href="https://check.ruhrbin.site/">Fixlist</a></h3>
-A free website checkup. Tests how fast a site loads on a phone with Google Lighthouse and lists what to fix in plain English.
-<br><br>
-<a href="https://ruhrbin.site/projects/fixlist">Case study</a> · <a href="https://github.com/RuHRabin/fixlist">Code</a>
-</td>
-<td width="50%" valign="top">
 <a href="https://ruhrbin.site/Gargantua/"><img src="assets/gargantua.webp" width="100%" alt="Gargantua: a black hole with a lensed accretion disk"></a>
 <h3><a href="https://ruhrbin.site/Gargantua/">Gargantua</a></h3>
 A browser game about black-hole physics. A shader bends light around the black hole for every pixel, and the music is synthesized live.
 <br><br>
 <a href="https://ruhrbin.site/projects/gargantua">Case study</a> · <a href="https://github.com/RuHRabin/Gargantua">Code</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ruhrbin.site/earthpulse/"><img src="assets/earthpulse.webp" width="100%" alt="EarthPulse: a world map of the last day's earthquakes"></a>
 <h3><a href="https://ruhrbin.site/earthpulse/">EarthPulse</a></h3>
 A live earthquake and severe-weather dashboard with a map and charts. No server, no API keys, no accounts.
 <br><br>
 <a href="https://ruhrbin.site/projects/earthpulse">Case study</a> · <a href="https://github.com/RuHRabin/earthpulse">Code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://ruhrbin.site/driving-school-3d/"><img src="assets/driving-school-3d.webp" width="100%" alt="Driving School 3D: a learner car on a 3D town street"></a>
-<h3><a href="https://ruhrbin.site/driving-school-3d/">Driving School 3D</a></h3>
-Learn the rules of the road in a 3D town: eight lessons and a final driving test, checked by a rules engine. Runs on phones.
-<br><br>
-<a href="https://ruhrbin.site/projects/driving-school-3d">Case study</a> · <a href="https://github.com/RuHRabin/driving-school-3d">Code</a>
 </td>
 </tr>
 </table>
