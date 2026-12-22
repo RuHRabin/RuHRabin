@@ -1,73 +1,32 @@
-<div align="center">
+<a href="https://ruhrbin.site"><img src="assets/cosmos.svg" width="100%" alt="Rakib Ul Hasan Rabin. I build software to understand how things work."></a>
 
-# Hi, I'm Rakib Ul Hasan Rabin
+<p align="center">
+I make browser games, 3D science simulations and live dashboards,<br>and work with machine learning in Python.
+</p>
 
-**Python & web developer · AI builder**
-
-I build fast websites, fix sites that are slow on phones or missing from Google,<br>
-write Python tools and make interactive 3D for the web.
-
-<br>
-
-[![Website](https://img.shields.io/badge/ruhrbin.site-111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ruhrbin.site)
-[![Work](https://img.shields.io/badge/My_work-111?style=for-the-badge&logo=bookstack&logoColor=white)](https://ruhrbin.site/work)
-[![Email](https://img.shields.io/badge/Email-111?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:rabin@ruhrbin.site)
-[![X](https://img.shields.io/badge/@RuHRabin-111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RuHRabin)
-
-</div>
-
-<br>
-
-## Selected work
+<p align="center">
+<a href="https://ruhrbin.site"><b>ruhrbin.site</b></a> &nbsp;·&nbsp; <a href="https://ruhrbin.site/work">All projects</a> &nbsp;·&nbsp; <a href="https://x.com/RuHRabin">X</a> &nbsp;·&nbsp; <a href="mailto:rabin@ruhrbin.site">Email</a>
+</p>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://ruhrbin.site/Gargantua/"><img src="assets/gargantua.webp" width="100%" alt="Gargantua: a black hole with a lensed accretion disk"></a>
-<h3><a href="https://ruhrbin.site/Gargantua/">Gargantua</a></h3>
-A browser game about black-hole physics. A shader bends light around the black hole for every pixel, and the music is synthesized live.
-<br><br>
-<a href="https://ruhrbin.site/projects/gargantua">Case study</a> · <a href="https://github.com/RuHRabin/Gargantua">Code</a>
+<td width="33%" align="center" valign="top">
+<a href="https://ruhrbin.site/projects/gargantua"><img src="assets/gargantua.webp" width="100%" alt="A black hole with a glowing, lensed accretion disk, drawn in stars"></a>
+<br><a href="https://ruhrbin.site/Gargantua/"><b>Gargantua</b></a><br><sub>A game around a black hole</sub>
 </td>
-<td width="50%" valign="top">
-<a href="https://ruhrbin.site/earthpulse/"><img src="assets/earthpulse.webp" width="100%" alt="EarthPulse: a world map of the last day's earthquakes"></a>
-<h3><a href="https://ruhrbin.site/earthpulse/">EarthPulse</a></h3>
-A live earthquake and severe-weather dashboard with a map and charts. No server, no API keys, no accounts.
-<br><br>
-<a href="https://ruhrbin.site/projects/earthpulse">Case study</a> · <a href="https://github.com/RuHRabin/earthpulse">Code</a>
+<td width="33%" align="center" valign="top">
+<a href="https://ruhrbin.site/projects/earthpulse"><img src="assets/earthpulse.webp" width="100%" alt="The Earth drawn in stars, with rings where great earthquakes struck"></a>
+<br><a href="https://ruhrbin.site/earthpulse/"><b>EarthPulse</b></a><br><sub>Live earthquakes, no server</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://ruhrbin.site/projects/science"><img src="assets/science.webp" width="100%" alt="The Solar System drawn in stars"></a>
+<br><a href="https://ruhrbin.site/Science/"><b>Science</b></a><br><sub>3D simulations with sources</sub>
 </td>
 </tr>
 </table>
 
-## More projects
-
-| Project | What it is |
-| --- | --- |
-| [**Science**](https://ruhrbin.site/Science/) | Interactive 3D simulations for physics, chemistry and math, each with a short article and cited sources · [case study](https://ruhrbin.site/projects/science) |
-| [**Schemify**](https://github.com/RuHRabin/Schemify) | Python CLI that turns messy CSV/JSON into a typed schema |
-| [**Bangla Sentiment**](https://github.com/RuHRabin/Bangla-Sentiment) | Bangla text sentiment classifier (scikit-learn, Streamlit) |
-| [**Sol-Mesh**](https://github.com/RuHRabin/Sol-Mesh) | Serverless, encrypted P2P messaging for Android |
-| [**Lantern Keeper**](https://ruhrbin.site/Pixel-Perfect-Web/) | A calm browser game (Canvas, Web Audio) |
-| [**Anime Assault: NYC**](https://ruhrbin.site/Anime-Assault-Game/) | A neon arena shooter in a single HTML file |
-| [**WebVid**](https://ruhrbin.site/WebVid/) | Films made entirely in code |
-
-**[See all projects →](https://ruhrbin.site/work)**
-
-## Tools I use
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,ts,kotlin,c,bash&perline=8" alt="Python, JavaScript, TypeScript, Kotlin, C, Bash">
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=threejs,react,astro,fastapi,sklearn,pytorch,docker,githubactions,arch&perline=9" alt="Three.js, React, Astro, FastAPI, scikit-learn, PyTorch, Docker, GitHub Actions, Arch Linux">
+<p align="center">
+<a href="https://github.com/RuHRabin/Schemify">Schemify</a> · <a href="https://github.com/RuHRabin/Bangla-Sentiment">Bangla Sentiment</a> · <a href="https://github.com/RuHRabin/Sol-Mesh">Sol-Mesh</a> · <a href="https://ruhrbin.site/Pixel-Perfect-Web/">Lantern Keeper</a> · <a href="https://ruhrbin.site/Anime-Assault-Game/">Anime Assault</a> · <a href="https://ruhrbin.site/WebVid/">WebVid</a>
 </p>
 
-Also WebGL and Web Audio for graphics and sound in the browser.
-
-<br>
-
-<div align="center">
-
-*Stay curious. Build, break, understand, repeat.*
-
-</div>
+<p align="center"><i>Stay curious. Build, break, understand, repeat.</i></p>
